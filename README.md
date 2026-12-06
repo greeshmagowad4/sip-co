@@ -34,3 +34,4 @@ Open `script.js` and edit `BRAND` and `FLAVOURS` at the top: shop name, drink na
 - `index.html`: page structure
 - `style.css`: styles and animations
 - `script.js`: flavour data and behaviour
+
