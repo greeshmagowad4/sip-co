@@ -2,7 +2,7 @@
 
 An animated product landing page where the whole page changes with each flavour. Drinks slide across automatically, and the background colour, headline word, drink artwork and text all change together.
 
-**Live demo:** https://greeshmagowad4.github.io/sip-co/
+**Live demo:** https://greeshmagowda47.github.io/sip-co/
 
 ![Preview of the Sip & Co flavour switcher page](screenshot.png)
 
@@ -48,4 +48,4 @@ Open `script.js` and edit the lines at the top:
 
 ## Author
 
-Made by [@greeshmagowad4](https://github.com/greeshmagowad4)
+Made by [@greeshmagowad4](https://github.com/greeshmagowda47)
